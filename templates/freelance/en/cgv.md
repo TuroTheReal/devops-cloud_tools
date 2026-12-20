@@ -1,7 +1,7 @@
 # CGV (French general terms of sale)
 
 > ⚠️ These templates follow **French law** (you invoice from France); only the language is English. French legal mentions are kept verbatim.
-> **Why this doc:** the contractual baseline shared by every mission. The quote carries the scope and the price, these terms carry the rules. The quote references them (§10 of the quote), and accepting the quote makes them binding.
+> **Why this doc:** the contractual baseline shared by every mission. The quote carries the scope and the price, these terms carry the rules. The quote references them (§9 of the quote), and accepting the quote makes them binding.
 > **Structure:** one document for every offer, one version to cite. Part 1 applies to every mission. Part 2 holds one chapter per offer; only the chapter of the offer named on the quote applies.
 > **How to use it:** a PDF attached to every quote, never a bare link. In B2B, article L.441-1 of the French commercial code makes them the basis of commercial negotiation: they must be provided to any professional buyer who asks for them.
 > **Version them.** The quote must cite the accepted version, otherwise you cannot prove which one applied. Version and date also go in `content-ops/freelance/provider.yml` (`cgv_version`, `cgv_date`), read by `/site-brief` and `/ai-brief`.

@@ -1,14 +1,13 @@
-# Acceptance of quote no. [no.]
+# Acceptance of the contractual terms of quote no. [no.]
 
-> **Why this doc:** the last page of the bundle (quote, CGV, data processing agreement), the only one the client signs. One signature for everything, placed after all it covers. You do not sign (see §11 of the quote).
+> **Why this doc:** the signature page of the "Contractual terms" document (frozen CGV, data processing agreement, this page), the second PDF of the quote. The client signs the quote and this document in the same electronic signature request: two signatures, one request. You do not sign (see the "Bon pour accord" page of the quote).
 > **AI box:** tick ☒ "does not authorise" by default. Tick ☒ "authorises" only if the client agreed by email at the brief, and then list the service in annex IV of the agreement (see the header of `dpa.md`).
-> Replace the `[placeholders]`. The `>` lines never reach the PDF.
+> Replace the `[placeholders]`. The `>` lines never reach the PDF. Assembly and export: see the header of `devis.md`.
 
-The Client accepts, without reservation:
+The Client accepts, without reservation, under quote no. [no.] dated [DD/MM/YYYY]:
 
-- quote no. [no.] dated [DD/MM/YYYY];
 - the general terms of sale (CGV), version [1.0] dated [DD/MM/YYYY];
-- the attached data processing agreement (article 28 GDPR).
+- the data processing agreement (article 28 GDPR) above.
 
 **Artificial intelligence on the Client's data** (data processing agreement, annex III). For its logs, databases, exports or mailboxes:
 
@@ -19,6 +18,6 @@ With no box ticked, the Client does not authorise it.
 
 **Client:** [company name], represented by [name, position]
 
-**Bon pour accord** (binding acceptance), on [DD/MM/YYYY]
+**Date:**
 
-Signature:
+**Signature:**

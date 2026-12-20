@@ -21,6 +21,8 @@
 #   - une ligne commencant par '>' est une consigne d auteur, jamais du
 #     contenu contractuel : elle est retiree. Ne pas citer avec '>'.
 #   - un bloc <details> est une annexe interne : il est retire.
+#   - une ligne '<!-- saut de page -->' (commentaire HTML, invisible dans un
+#     apercu Markdown) devient un saut de page dans le PDF.
 #
 # Usage:
 #   ./md2pdf.sh templates/freelance/fr/cgv.md
@@ -103,6 +105,8 @@ while i < len(lignes):
     l = lignes[i]
     if re.match(r'^\s*$', l):
         i += 1; continue
+    if l.strip() == '<!-- saut de page -->':
+        out.append('<div style="break-after: page"></div>'); i += 1; continue
     if l.startswith('---'):
         out.append('<hr>'); i += 1; continue
     m = re.match(r'^(#{1,6})\s+(.*)$', l)
