@@ -1,12 +1,12 @@
 # Accord de traitement des données (article 28 du RGPD)
 
 > **Pourquoi ce doc :** dès que tu accèdes à des données personnelles pour le compte d'un client (sa messagerie pour un setup IA, une base de production pendant une migration, les messages d'un formulaire de contact), tu es son **sous-traitant** au sens du RGPD. L'article 28 impose alors un contrat écrit avec des mentions obligatoires. Les CGV (§16) renvoient à ce document : sans lui, tu n'accèdes à aucune donnée personnelle.
-> **Toujours joint, une seule signature :** pour les 3 offres, le devis, les CGV et cet accord partent dans **un seul PDF**. La signature du devis vaut acceptation de l'accord (l'article 28.9 exige un écrit, électronique admis, pas un document signé à part). Ordre et commande d'export : voir l'en-tête de `devis.md` (devis, CGV figées, cet accord, page d'acceptation).
+> **Toujours joint :** pour les 3 offres, cet accord part avec les CGV figées et la page de signature dans le document « Conditions contractuelles », le second PDF du devis, signé dans le même envoi que le devis. La signature du devis vaut déjà acceptation de l'accord ; celle des conditions la confirme et porte la case IA (l'article 28.9 exige un écrit, électronique admis). Assemblage et export : voir l'en-tête de `devis.md`.
 > **Base :** les **clauses contractuelles types** de la Commission européenne (décision d'exécution (UE) 2021/915 du 4 juin 2021, article 28, paragraphe 7, du RGPD). Texte officiel repris mot pour mot, options choisies. Les utiliser couvre toutes les mentions de l'article 28 ; la CNIL les recommande sans les imposer.
 > **Interdit de modifier les clauses** (clause 2). Seules les **annexes** se remplissent, et on peut ajouter des dispositions qui ne les contredisent pas (« Dispositions complémentaires » en fin de document).
 > **Options retenues :** clause 1 option 1 (RGPD) ; clause 5 (adhésion d'autres parties) non retenue ; clause 7.7 option 1 (aucun sous-traitant ultérieur sans autorisation écrite spécifique) ; clauses 8 et 9 option 1 (RGPD). Seule modification typographique : les tirets cadratins du texte officiel sont remplacés par des parenthèses ou une virgule, sans changement de sens.
 > **Annexe II :** garde la variante de l'offre du devis (A infra, B refonte, C setup IA), supprime les deux autres, précise les crochets. Seule la variante de l'offre au devis s'applique, même si tu oublies d'en supprimer une.
-> **IA sur les données du client (annexes III et IV) :** par défaut, ton IA ne voit que le code, la configuration, le contenu public et ce que le client te donne pour cadrer la mission. Pour plus (journaux, bases, exports, messagerie) : **non par défaut**. Si le projet en a besoin, tu le proposes au brief, le client confirme par e-mail, et la case « autorise » est cochée sur la page d'acceptation. ⚠️ Cette autorisation n'est valable que si le service d'IA est lui-même ton sous-traitant sous contrat article 28 : c'est le cas de l'API Anthropic (Commercial Terms, DPA intégré), **pas** d'un abonnement Pro ou Max (Consumer Terms, Anthropic n'y est pas sous-traitant). Autorisation cochée = session sur clé API, et Anthropic inscrit à l'annexe IV. Sources : [legal and compliance](https://code.claude.com/docs/en/legal-and-compliance), [DPA Anthropic](https://www.anthropic.com/legal/data-processing-addendum).
+> **IA sur les données du client (annexes III et IV) :** par défaut, ton IA ne voit que le code, la configuration, le contenu public et ce que le client te donne pour cadrer la mission. Pour plus (journaux, bases, exports, messagerie) : **non par défaut**. Si le projet en a besoin, tu le proposes au brief, le client confirme par e-mail, et la case « autorise » est cochée sur la page de signature des conditions contractuelles. ⚠️ Cette autorisation n'est valable que si le service d'IA est lui-même ton sous-traitant sous contrat article 28 : c'est le cas de l'API Anthropic (Commercial Terms, DPA intégré), **pas** d'un abonnement Pro ou Max (Consumer Terms, Anthropic n'y est pas sous-traitant). Autorisation cochée = session sur clé API, et Anthropic inscrit à l'annexe IV. Sources : [legal and compliance](https://code.claude.com/docs/en/legal-and-compliance), [DPA Anthropic](https://www.anthropic.com/legal/data-processing-addendum).
 > **Annexe III :** ce sont des engagements réels. Ne signe pas tant qu'une mesure n'est pas vraie chez toi (voir la checklist en fin de document).
 > ⚠️ Pas un conseil juridique. À faire relire avec les CGV (content-ops#21).
 > Sources : [EUR-Lex, décision 2021/915](https://eur-lex.europa.eu/eli/dec_impl/2021/915/oj), [CNIL, clauses contractuelles types responsable de traitement et sous-traitant](https://www.cnil.fr/fr/clauses-contractuelles-types-entre-responsable-de-traitement-et-sous-traitant).
@@ -202,7 +202,7 @@ d) À la suite de la résiliation du contrat, le sous-traitant supprime, selon l
    Adresse : [adresse]
    Nom, fonction et coordonnées de la personne de contact : [nom, fonction, e-mail]
    Délégué à la protection des données, le cas échéant : [nom, e-mail, ou « aucun »]
-   Signature et date d'adhésion : signature de la page d'acceptation du devis n° [n°], le [JJ/MM/AAAA]
+   Signature et date d'adhésion : signature du devis n° [n°] et de ses conditions contractuelles, le [JJ/MM/AAAA]
 
 **Sous-traitant**
 
@@ -269,7 +269,7 @@ Seule s'applique la variante correspondant à l'offre indiquée au devis. Les au
 
 Le responsable du traitement a autorisé le recours aux sous-traitants ultérieurs suivants : **aucun**.
 
-> Si le client a coché l'autorisation d'IA sur la page d'acceptation, remplace « aucun » par : « Anthropic PBC, [adresse indiquée sur anthropic.com/legal], États-Unis ; service : API Claude, analyse des données autorisées sur la page d'acceptation ; transferts hors de l'Union encadrés par l'accord de traitement des données d'Anthropic. »
+> Si le client a coché l'autorisation d'IA sur la page de signature des conditions, remplace « aucun » par : « Anthropic PBC, [adresse indiquée sur anthropic.com/legal], États-Unis ; service : API Claude, analyse des données autorisées sur la page de signature des conditions contractuelles ; transferts hors de l'Union encadrés par l'accord de traitement des données d'Anthropic. »
 
 Les services que le Client souscrit lui-même, à son nom (fournisseur d'intelligence artificielle, messagerie, agenda, outil de notes, hébergeur, service de formulaire), relèvent de ses propres contrats avec leurs éditeurs (§16 ter des CGV). Ils ne sont pas des sous-traitants ultérieurs du sous-traitant.
 
@@ -291,7 +291,7 @@ Ajoutées conformément à la clause 2, point b), elles ne contredisent pas les 
 - [ ] Annexe III vraie chez toi aujourd'hui : disque chiffré, compte admin séparé, mises à jour sous 30 jours, verrouillage de session (durcissement du poste : content-ops#36), double authentification partout (content-ops#33), gestionnaire de mots de passe
 - [ ] Aucun assistant d'IA à toi sur des données personnelles du client (Claude Code compris) : si tu en as besoin, il devient un sous-traitant ultérieur à inscrire en annexe IV avec l'accord écrit du client, et c'est un transfert hors UE à encadrer (clause 7.8)
 - [ ] Données sensibles : déclaration du client reçue (§16 bis des CGV)
-- [ ] Page d'acceptation signée (vaut signature de l'accord) avant tout accès, accord dans le même PDF
+- [ ] Devis et conditions contractuelles signés avant tout accès, accord dans le PDF des conditions
 - [ ] Une copie signée gardée pendant toute la mission et au moins [5] ans après (preuve en cas de contrôle) [à vérifier]
 
 </details>

@@ -1,6 +1,6 @@
 # Conditions générales de vente
 
-> **Pourquoi ce doc :** le socle contractuel commun à toutes tes missions. Le devis porte le périmètre et le prix, les CGV portent les règles. Le devis les référence (§10 du devis), leur acceptation avec le devis les rend opposables.
+> **Pourquoi ce doc :** le socle contractuel commun à toutes tes missions. Le devis porte le périmètre et le prix, les CGV portent les règles. Le devis les référence (§9 du devis), leur acceptation avec le devis les rend opposables.
 > **Structure :** un seul document pour toutes les offres, une seule version à citer. La partie 1 s'applique à toute mission. La partie 2 contient un chapitre par offre ; seul le chapitre de l'offre indiquée au devis s'applique.
 > **Comment s'en servir :** un PDF joint à chaque devis, jamais un lien seul. En B2B, l'article L.441-1 du code de commerce en fait le socle de la négociation : elles doivent être communiquées à tout acheteur professionnel qui les demande.
 > **Versionne-les.** Le devis doit citer la version acceptée, sinon tu ne pourras pas prouver laquelle s'appliquait. Version et date aussi dans `content-ops/freelance/provider.yml` (`cgv_version`, `cgv_date`), lues par `/site-brief` et `/ai-brief`.
